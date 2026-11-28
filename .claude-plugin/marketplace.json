@@ -14,7 +14,7 @@
       "name": "xapi-engineer",
       "source": "./plugins/xapi-engineer",
       "description": "xAPI statement generation and validation expert for educational assessment tracking",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Timothy Liao",
         "email": "tim80411@gmail.com"

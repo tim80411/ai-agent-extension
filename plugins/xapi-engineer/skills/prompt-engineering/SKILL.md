@@ -1,6 +1,15 @@
 ---
 name: Prompt Engineering for Assessment
-description: This skill should be used when the user asks to "analyze a prompt", "design assessment prompts", "identify required materials for xAPI", "map prompt to xAPI structure", "optimize test question prompts", or needs to understand what context materials are needed to generate valid xAPI statements from educational assessment scenarios.
+description: >-
+  This skill should be used when the user asks to "analyze a prompt", "design assessment prompts",
+  "identify required materials for xAPI", "map prompt to xAPI structure", "optimize test question prompts",
+  "要先餵 AI 哪些資料", "prompt 要準備哪些素材", "產生 xAPI 需要哪些資料", "素材清單缺什麼、哪些不需要",
+  "分析 prompt", "設計評量 prompt", or needs to understand what context materials are needed to generate
+  valid xAPI statements from educational assessment scenarios (quiz, exam, practice, flashcards).
+  Use this skill whenever the user describes such a scenario in natural language and asks which materials
+  to prepare or which items in their list are missing or unnecessary; /xapi-engineer:analyze is only the
+  slash-command entry point the user types by hand. Not for looking up xAPI spec facts such as a verb IRI
+  or the score.scaled range — use xapi-specification for those.
 version: 1.0.0
 ---
 

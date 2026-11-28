@@ -1,6 +1,6 @@
 {
   "name": "xapi-engineer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "xAPI statement generation and validation expert for educational assessment tracking",
   "author": {
     "name": "Timothy Liao",
@@ -8,5 +8,12 @@
   },
   "repository": "https://github.com/tim80411/ai-agent-extension",
   "license": "MIT",
-  "keywords": ["xapi", "tincan", "lrs", "learning-analytics", "cmi5", "scorm"]
+  "keywords": [
+    "xapi",
+    "tincan",
+    "lrs",
+    "learning-analytics",
+    "cmi5",
+    "scorm"
+  ]
 }
