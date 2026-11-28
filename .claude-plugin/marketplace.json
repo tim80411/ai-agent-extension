@@ -74,7 +74,7 @@
       "name": "tunnelbox-cli",
       "source": "./plugins/tunnelbox-cli",
       "description": "TunnelBox CLI usage guide — manage local static sites, servers, and Cloudflare tunnels via the tunnelbox command",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Timothy Liao",
         "email": "tim80411@gmail.com"
