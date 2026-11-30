@@ -2,11 +2,15 @@
 name: tunnelbox-tunnel
 description: >-
   Use this skill when the user wants to expose a site publicly via Cloudflare
-  Quick Tunnel, or stop an existing tunnel. Trigger phrases include:
+  Quick Tunnel, or stop an existing tunnel.
+  凡是要把已存在的 TunnelBox 站台開成臨時公開連結（trycloudflare.com 網址），或關掉已開的 tunnel，務必先載入本 skill；使用者只問「該怎麼做」「先告訴我方法」、只要你列出步驟或會下的指令、還沒要你動手、甚至說不要實際執行時也一樣要用——載入 skill 只是讀說明，不算執行指令。
+  本 skill 內含不讀就不會知道的規則：公開前的站台確認與 cloudflared 環境檢查順序、tunnel quick 會自動啟動本地伺服器所以不需手動 server start、所有指令要帶 --json 並處理 serverAutoStarted／alreadyRunning／noTunnel 回應、回報時必須說明網址是臨時的且每次啟動都會換新並附上停止指令、要停止但站台不明確時先查站台清單讓使用者確認。
+  Trigger phrases include:
   "公開站台", "把 site 公開到網路", "start a tunnel", "quick tunnel",
   "expose my site", "get a public URL", "share my site publicly",
   "停止 tunnel", "stop tunnel", "關閉公開連結", "取消公開",
   "我要一個公開網址", "幫我開 tunnel", "把網站分享出去".
+  不適用：要固定網域、自訂網域、給人長期使用或重開機後仍是同一個網址（Quick Tunnel 網址每次都會變），改用 tunnelbox-domain；從本地資料夾或專案一鍵建站並發布，改用 tunnelbox-publish。
 ---
 
 # TunnelBox Tunnel Operations

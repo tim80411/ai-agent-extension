@@ -1,6 +1,16 @@
 ---
 name: xAPI Specification
-description: This skill should be used when the user asks about "xAPI statement structure", "xAPI verbs", "activity types", "cmi5 specification", "learning record store", "xAPI result format", "interaction types", "xAPI context", or needs to understand Experience API standards for educational assessment tracking.
+description: >-
+  This skill should be used when the user asks about "xAPI statement structure", "xAPI verbs", "activity types",
+  "cmi5 specification", "learning record store", "xAPI result format", "interaction types", "xAPI context",
+  "xAPI statement 怎麼寫", "產出 xAPI／cmi5 statement", "檢查 statement 符不符合 cmi5 規範", "cmi5 規範",
+  "LRS 收到的紀錄對不對", or needs to understand Experience API standards for educational assessment tracking.
+  Also use it when the user wants concrete xAPI or cmi5 statement JSON written (e.g. passed, failed, completed,
+  terminated for an AU), or wants existing statements or a cmi5 statement sequence reviewed for spec violations
+  (account vs mbox, verb IRI, score.scaled, duration, masteryscore, cmi5 category, order).
+  /xapi-engineer:generate and /xapi-engineer:validate are only slash-command entry points the user types by hand.
+  Not for SCORM 1.2/2004 cmi.* data model questions (window.API, cmi.interactions, cmi.core.score), and not
+  for deciding which materials to feed an AI prompt — use prompt-engineering for that.
 version: 1.0.0
 ---
 

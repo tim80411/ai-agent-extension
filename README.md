@@ -48,7 +48,7 @@ xAPI statement generation and validation expert for educational assessment track
 
 - **Skills**: `figma-read`（透過連結讀取 Figma 設計稿，抽取結構化版面摘要）
 - **Agents**: figma-reader
-- **Commands**: `/figma-read`
+- **Commands**: `/figma-read`（直接叫起 `figma-read` skill）
 - **Version:** 0.1.0
 
 #### marketing-toolkit

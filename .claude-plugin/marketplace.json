@@ -14,7 +14,7 @@
       "name": "xapi-engineer",
       "source": "./plugins/xapi-engineer",
       "description": "xAPI statement generation and validation expert for educational assessment tracking",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Timothy Liao",
         "email": "tim80411@gmail.com"
@@ -29,7 +29,7 @@
       "name": "design-toolkit",
       "source": "./plugins/design-toolkit",
       "description": "設計工具集：目前收錄 figma-read（透過連結讀取 Figma 設計稿，抽取結構化版面摘要，最小化 context 用量）",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Timothy Liao",
         "email": "tim80411@gmail.com"
@@ -74,7 +74,7 @@
       "name": "tunnelbox-cli",
       "source": "./plugins/tunnelbox-cli",
       "description": "TunnelBox CLI usage guide — manage local static sites, servers, and Cloudflare tunnels via the tunnelbox command",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Timothy Liao",
         "email": "tim80411@gmail.com"

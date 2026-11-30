@@ -1,6 +1,6 @@
 {
   "name": "design-toolkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "設計工具集：目前收錄 figma-read（透過連結讀取 Figma 設計稿，抽取結構化版面摘要，最小化 context 用量）",
   "author": {
     "name": "Timothy Liao",
@@ -8,5 +8,10 @@
   },
   "repository": "https://github.com/tim80411/ai-agent-extension",
   "license": "MIT",
-  "keywords": ["design", "figma", "ui-layout", "context-optimization"]
+  "keywords": [
+    "design",
+    "figma",
+    "ui-layout",
+    "context-optimization"
+  ]
 }
